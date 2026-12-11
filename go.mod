@@ -1,6 +1,6 @@
 module github.com/leoverto/mumbledj
 
-go 1.24.0
+go 1.26
 
 toolchain go1.27.4
 
@@ -11,7 +11,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 )
 
 require (
