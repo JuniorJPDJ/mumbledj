@@ -23,7 +23,7 @@ RUN     make build install
 FROM    alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 # renovate: datasource=repology depName=alpine_3_25/ffmpeg versioning=loose
-ARG     FFMPEG_VERSION="8.1.4-r0"
+ARG     FFMPEG_VERSION="9.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/openssl versioning=loose
 ARG     OPENSSL_VERSION="3.5.10-r0"
 # renovate: datasource=repology depName=alpine_3_25/aria2 versioning=loose
